@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- asi se llama a la hoja de estilo -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- La otra manera de dar estilo es acá en el head, poner styley usar un selector en este caso seleccionamos h1 y que todos los h2 van a tener esas propiedades y valores, pero si tuviera otro html con h2, no va a verse con estos estilos, no va a funcionar.  -->
+    <style>
+            /* TODOS LOS H2 tendran este estilo */
+        h2{ 
+            color: rgb(250, 172, 223);
+            font-size: 120px;
+            background-color: rgb(160, 95, 137);
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Hay 3 maneras de hacer ccs, una es ccs en lines. color por ejemplo es una propiedad, y lo otro es un valor, pero en la mayoria de los casos es una mala practica ya que lo bueno es que de otra manera podemos reutilizar los estilos-->
+<h1 style="color: blueviolet; font-size: 130px; background-color: pink;">Mi CSS en linea</h1>
+
+<h2 class="titulo">Galita</h2>
+<!-- si quiero que este de acá tenga un estilo especial, le voy a asignar una clase -->
+<h2 class="titulo-especial">Toulouse</h2>
+<h2 class="titulo">Berlioz</h2>
+<button class="boton-chiquito">clikiti</button>
+
+<!-- un elemento puede tener mas de una clase -->
+ <span class="pildora pildora-lila">Pildora lila</span>
+ <span class="pildora pildora-verde">Pildora verde</span>
+
+</body>
+</html>

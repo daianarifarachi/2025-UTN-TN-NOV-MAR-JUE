@@ -1,0 +1,58 @@
+:root{
+    --primary-color: ;
+    --gray-100: ;
+    --gray-300:;
+    --gray-400:;
+    --ff-text:,
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ;
+
+}
+
+header{
+    background-color: var();
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header__search-products-form{
+    background-color: white;
+    width: 600px;
+   position: relative;
+   display: flex;
+   align-items: center;
+   border-radius:2px;
+
+}
+
+.header__search-products-form input{
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    padding: 10px 15px;
+
+
+}
+
+..header__search-products-form input::placeholder{
+    color: var(--gray-400)
+}
+
+.header__search-btn{
+    position:absolute;
+    border: none;
+    background-color: transparent;
+   right: 16px;
+   height: 70%;
+   padding-left: 16px;
+
+
+}

@@ -1,0 +1,41 @@
+  /* TODOS LOS H2 tendran este estilo */
+h2{ 
+    color: blue;
+    font-size: 120px;
+    background-color: cadetblue;
+}
+
+/* selector de clase */
+/* todos los que tengan clase titulo tendran ese estilo */
+.titulo {
+    color: rgb(245, 164, 251);
+    font-size: 120px;
+    background-color: cadetblue;
+}
+
+.titulo-especial {
+    color: rgb(164, 251, 229);
+    font-size: 120px;
+    background-color: rgb(232, 157, 99);
+
+}
+
+.boton-chiquito{
+    background-color: rgb(255, 192, 228);
+}
+
+/* encarar primero los estilos, libreria de estilos, tipo de titulos, tipo de botones, todos los componentes */
+
+.pildora{
+    border-radius: 20px;
+    padding: 5px 7px 5px 7px;
+    color: black;
+}
+
+.pildora-lila{
+    background-color: rgb(247, 151, 247);
+}
+
+.pildora-verde{
+    background-color: rgb(151, 247, 178);
+}

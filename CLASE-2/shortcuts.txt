@@ -1,0 +1,18 @@
+Cmd+S = Guardar
+Cmd+C = Copiar
+Cmd+V = Pegar
+Cmd+X = Cortar
+Cmd+Y = Rehacer
+Cmd+ Z= Deshacer
+Opt+Z = Activa el text wrap (Ajuste de texto)
+Shif+Tab= destabular
+Cmd + Shif+ 7 = comentarios 
+Cmd + k, Cmd + c = comentarios
+Option + shif + a = comentarios
+Seleccionar texto + option + flecha para arriba o abajo =  Mover codigo
+Cmd + K, Cmd + T = Ver themes
+Option + Shif + F = formatear codigo
+EL ATRIBUTO QUE QUIERA * NUMERO = pj: li*3 me hace: 
+<li></li>
+<li></li>
+<li></li>

@@ -1,0 +1,11 @@
+li*4>a + ENTER:
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+<li><a href=""></a></li>
+
+Las secciones son bloques tematicos 
+Article: buscar bien para que servia
+
+Si quiero que haga el efecto zona prop, que me abre en otra pestaña lo que cliqueo, tengo que poner: 
+<a target= "_blank" href="el link" > descripcion del link</a>

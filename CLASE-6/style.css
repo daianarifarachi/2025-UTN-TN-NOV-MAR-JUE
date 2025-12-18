@@ -1,0 +1,54 @@
+/* 
+Especificidad: que tan especificos somos a la hora de poner estilos.
+
+    selector de elementos con el numero del elemento
+
+    .selector de clase (le dan un nombre generico que se pueden reutilizar)
+
+    # selector de id (son de un solo uso, unicos) Tienen mas jerarquia.
+    (cuando este mas abajo gana)
+
+    inline css: (mala practica) aplicados css en HTML en una misma linea 
+
+    !important: se aplica a nivel de propiedad, mata todo el sistema de especificidad. 
+    dos casos en los que esta justificado: -libreria.
+    -entrega prioritaria. 
+
+
+Cascada: dependiendo del orden de nuestro codigouna instruccion podria tener mas precedencia que otra, el ultimo que lo tome va a quedar 
+*/
+/* selector universal: APLICA ESTO A TODOS LOS ELEMENTOS - NO ES NADA ESPECIFICO */
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* selector de elementos es menos especifico */
+h1{
+    color: yellow;
+}
+#titulo{
+    color: green;
+}
+/* acá este de abajo le gana al de arriba */
+#titulo{
+    color: rgb(145, 19, 113);
+}
+
+/* selector de clase */
+.titulo {
+    color: black;
+    /* font weigth es el peso de la fuente */
+    font-weight: 900;
+    font-size: 48px;
+}
+
+.titulo {
+    color: blueviolet;
+}
+
+/* ponerle doble guion a las modificadoras */
+.titulo--marron {
+    color: rgb(73, 73, 73);
+}
+
+/* el selector de clase es mas especifico que el selector de elementos */

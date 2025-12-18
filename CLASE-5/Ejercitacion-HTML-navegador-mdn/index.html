@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercitacion-HTML-Navegador-mdn</title>
+    <style>
+        /* Queremos que este oculto -esto es para ocultar el label */
+    .buscador-label{
+        display: none;
+        /* visibility: hidden */
+    }
+    .input{
+        padding-left: 16px;
+    }
+    </style>
+</head>
+
+<body>
+    <!-- BUSCADOR FILTRO - todo buscador forma parte de un form-->
+    <form class="aside-format">
+        <label for="buscador" class="buscador-label"> Escribe para buscar</label>
+    <input type="text" placeholder="&nbsp Filter" id="buscador">
+    </form>
+    
+    <nav>
+        <ul>
+            <li>
+                <!-- Tenia antes esto <span> <b>HTML</b> </span> pero es mejor tener un ancla ya que redirige a un lado. hay que hacer class mas genericas-->
+                    <a href="#" class="sidebark-link-active"> <b>HTML</b> </a>
+                    <ul>
+                        <!-- SECTION: Guides -->
+                        <li>
+                            <a>Guides</a>
+                            <ul>
+                                <li><a href="#"></a>Cheatsheet</li>
+                                <li><a href="#"></a>Comments</li>
+                                <li><a href="#"></a>Constraint validation</li>
+                                <li><a href="#"></a>Content categories</li>
+                                <li><a href="#"></a>Date and time formats</li>
+                                <li><a href="#"></a>Microdata</li>
+                                <li><a href="#"></a>Microformats</li>
+                                <li><a href="#"></a>Quirks and standards modes</li>
+                                <li><a href="#"></a>Responsive images</li>
+
+                            </ul>
+                        </li>
+                    </ul>
+<!-- SECTION: How to -->
+            <li> 
+                <a href="#">How to></a>
+                <ul>
+                    <li><a href="#"></a>Define terms with HTML</li>
+                    <li><a href="#"></a>Use data attributes</li>
+                    <li><a href="#"></a>Use cross-origin images</li>
+                    <li><a href="#"></a>Add a hitmap on top of an image</li>
+                    <li><a href="#"></a>Author fast-loading HTML pages</li>
+                    <li><a href="#"></a>Add JavaScript</li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#"><b>Reference</b></a>
+                <ul>
+
+                    <li>
+                        <a href="">Elements</a>
+                            <ul>
+                                <li><a href="#"></a></li>
+                                <li><a href="#"></a></li>
+                                <li><a href="#"></a></li>
+                            </ul>
+                    </li>
+                    <li>
+                        <a href=""></a>Attributes</a>
+                        <ul>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href=""></a>Global attributes
+                        <ul>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href=""></a>Attributes by element
+                        <ul>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href=""></a>Attributesvalues
+                        <ul>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                            <li><a href="#"></a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+            </li>
+            </li>
+        </ul>
+
+    </nav>
+</body>
+
+</html>

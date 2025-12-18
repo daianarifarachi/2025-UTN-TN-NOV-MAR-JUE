@@ -1,0 +1,119 @@
+/* ------------- Flexbox:---------------------------------------------------------------------------------------
+    Row: Fila uno al lado del otro
+    Column: uno abajo del otro
+    Reverse: revertir el flexbox, invertir - no se usa mucho. 
+
+    Un padre ordena a sus hijos 
+    cuando el padre es una flexbox, los hijos directos
+    son flex-items ya no son elementos comunes. 
+
+    Voy a aplicar las capacidades flexibles al padre. 
+
+    Cuando un elemento es flex, se habilitan las propiedades flexibles:
+    Cuando un elemnto es flexible, tiene ciertas configuraciones por defecto: uno pone display flex y por defecto ya es:
+    ----> flex-direction:row; sobreespecificando , lo que esta obvio, después lo podemos especificar
+    ---->justify-content: left (esta por defecto) | flex-star
+    -----------------------------------------------------------------------------------------------------------*/
+
+/*------------------- NORMALIZACION CSS: ---------------------------------------------------------------------
+Primero hay que normalizar el css, para sacar los estilos problematicos que trae por defecto en navegador  
+--------------------------------------------------------------------------------------------------------------*/
+
+/* ------------------Display: (esto no importa tanto porque esto se anula cuando uso diplay flex)
+        - block: elemento en bloque uno abajo del otro ocupa siempre todo el bloque, pj: un div, que ocupa 
+        todo el ancho. 
+
+        - inline: elemento que se pueden alinear, y ocupan solo el contenido. ej: los span, o las anclas. No se
+        pueden modificar sus dimensiones. 
+
+        - inline-block: se pueden alinear, ocupan solo el contenido, y si se le puede modificar las dimensiones.
+        pj: las imagenes , los imputs. 
+    --------------------------------------------*/
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(209, 244, 71);
+    /* ----------------primero quiero poner en fila los elementos para eso necesito: flex --------------------*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0px 40px 0px 40px;
+    align-items: center;
+    height: 50px;
+
+
+}
+
+nav{
+    display: flex;
+    gap: 40px;
+}
+
+.padre{
+    /* medida relativa - vh: viewport height - (altura de la pantalla) 
+    100vh = 100% del alto del viewport
+    1vh= 1% del alto del viewport*/
+
+    height: calc(100vh - 50px); /* acá hago el calculo de la altura del padre menos la altura de header (solo funciona si tengo una medida de header)*/
+
+    background-color: rgb(188, 156, 217);
+    display: flex; /*-------- a partir de flexbox podemos mover todo a gusto y piacere (acomodar el layout) , con esto habilitamos que el padre sea una flexbox------------*/
+    flex-direction: column; /* row; */ /*---------
+   
+    SI FELX DIRECTION ES ROW:
+    hijos pasan a estar automaticamente uno, al lado del otro. 
+    justify-content: ajusta el eje x (horizontal)  align-item: ajusta en eje y (vertical)
+    
+    SI FELX DIRECTION ES COLUMN: uno abajo del otro.
+    justify-content: ajusta el eje y (vertical)  align-item: ajusta en eje x (horizontal)
+
+    flex-direction es una porpiedad que solo se puede poner en un elemento que sea flexbox, la propiedad flexible solo funciona si esta activo el display flex ---------------*/
+
+    gap: 20px; /* sirve para espaciar elementos  */
+    justify-content: center ; /* start o left ponerlo siempre */
+    justify-content: space-evenly;
+
+    align-items: end;
+
+    /* justify-content: cuando me sobra espacio puedo usar los valores de spacing sobre justify-content:
+    Todas estas dependen del espacio sobrante.
+            space-evenly: espaciar entre cada hijo y los bordes una division. Una misma distancia entre los
+            elementos, y entre los bordes de la pagina.
+
+            space-between: IMPORTANTE! MAS USADO - divide el espacio sobrante, este lo aplica entre cada hijo (no a los bordes) cuando lo mezclas con padding se vuelve una herramienta muy importante. 
+
+            space-aroun */
+
+            /* 
+            si flex-direction es row
+            align-items : ajusta verticalmente
+            justify-content: ajusta horizontalmente
+            
+            si es flex-direction:column 
+            los ejes rotan */
+
+}
+
+.hijo{
+    width: 50px;
+    height: 100px;
+    border-radius: 10px;
+    background-color: black;
+}
+
+.hijo-1{
+    background-color:aquamarine
+}
+
+.hijo-2{
+    background-color:palevioletred ; 
+}
+
+.hijo-3{
+    background-color:rgb(92, 128, 92) ; 
+}

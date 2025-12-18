@@ -1,0 +1,56 @@
+*{
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+
+.padre{
+    height: 100vh;
+    background-color: red;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* el padre tiene position relative para que los hijos entiendan */
+    position: relative;
+    width: 70vw;
+}
+.hijo {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+/* posicion relativa desde la posicion original*/
+.hijo-2 {
+border-radius: 50px;
+width: 50px;
+height: 50px;
+right: -25px;
+display: flex;
+
+    /* position por defecto que no hace nada es position static= no puedo moverlos para ningun lado, funciona como viene por defecto */
+    /* position: relative; */
+    /* en el relative se respeta la posicion original, como que los hermanos le guardan el lugar */
+    /*  top: 50px; */  /*hacia abajo */
+    /* bottom: 50px;  */ /* hacia arriba */
+    /* left: 50px; */ 
+    /* right: 50px; */ 
+    /* z-index: 1; */ /* para darle prioridad de si algo esta arriba o abajo */
+    /* las propiedades tiene precedencia top tiene por sobre boton, y right por sobre left */
+    /* evitar pisarse, usar top y right */
+    position: absolute;
+    /* deja de ser parte de sus hermanos, acá no tiene mas lugar, se fue de la villa perdio su silla, su lugar en la fija */
+    
+    left: 0
+
+    ;
+}
+
+.hijo-3 {
+   /*  z-index: 3; */
+    /* EL QUE TENGA Z INDEX MAS ALTO VA ARRIBA-CAPA SUPERIOR */
+
+}

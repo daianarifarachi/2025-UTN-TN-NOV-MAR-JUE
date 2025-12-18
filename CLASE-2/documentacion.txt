@@ -1,0 +1,74 @@
+SINTAXIS
+HTML: Nos sirve para marcar la estructura de nuestra web.
+CSS: Nos permite hacer los estilos de nuestra web. 
+JAVA SCRIPT: Nos pemite hacer la funcionalidad en nuestra web. 
+
+Etiquetas:
+El tipo de etiqueta esta definido por el elemento. El elemento define el tipo de etiqueta.
+pj: ser imagen te obliga a ser de autocierre.
+
+
+Autocierre
+     <img/> -> HTML 4 (Version antigua)
+     
+     <img>  -> HTML 5 (Version Actual)
+
+
+Cierre
+     Tienen la caracteristica de poder contener contenido o otras etiquetas.
+    <div>Hola</div>
+    <button>Click</button>
+    <a>Ir a inicio</a>
+    <b></b> 
+
+ELEMENTOS:
+    Los elementos tienen un significado o funcionalidad
+
+    - img -> colocar imagenes
+    - button -> crea botones, pero no confundir con los botones que cambian la direccion (ancla)
+    - a -> Hacer hipervinculos, te llevan a una direccion ancla
+    - div -> sirve para dividir codigo, dividir secciones, elementos, partes de la pagina.
+    solo se usa como divisor. 
+    - b -> Bold (negrita) Permite hacer que el texto sea negrita.
+
+Atributos:
+    Son configuraciones sobre el elemento 
+
+    El elemento (la etiqueta) img: puede recibir los siguientes atributos:
+      - src (Source) que debe ser una direccion web valida donde esta la imagen que quieres colocar.
+      - widht : (ancho) es cuanto de ancho tiene nuestra imagen
+    
+    El elemento A:
+      - href (Host reference) direccion web valida a la que nos va. allevar esa ancla.
+
+Nesting (anidamiento):
+    Es la caracteristica de las etiquetas de cierre de poder encerrar como contenido a otras etiquetas.
+    Padres e hijos
+    Ejemplo: <div><img/></div>
+   
+    <div>
+    <button>Comprar</button>
+    <a><b>Reclama</b></a>
+    </div>
+
+Indentacion (Indent) (Buenas practicas)
+   Poder marcar con espacios, tabulaciones, las jerarquias/orden (padre hijos) de nuestro codigo.
+   (Shif+Tab es para destabular)
+    <div>
+        <button></button>
+        <a>
+            <b>Reclamar</b>
+        </a>
+    </div> 
+
+index.html
+    Tiene que ser hijo de la carpeta raiz, hijo directo de mi carpeta raiz.
+
+    Lo primero que se abre es el index.HTML
+
+    Por Ejemplo: Queres leer un libro de cs. naturales pero podes encontrar muchas cosas, vos para organizarte, tenes en el inicio el indice que te va indexando, enlistando, sobre que temas se hablan en cada lugar. 
+    Es la pagina de inicio 
+
+Las paginas web -> son proyectos que se arman con carpetas -> clase 2 es la raiz el root directory (es lo que se sube a los hosting?) -> contiene todo el contenido de mi proyecto.
+
+

@@ -1,0 +1,58 @@
+/* Propiedades de texto */
+/* Cargamos un cc externo */
+/* Primer paso copiar y pegar @import url y el segundo copiar el Font family */
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    /* todos mis textos tendran esta fuente */
+    font-family: "Rubik", sans-serif;
+    
+    /* el padding se calcula asia adentro con border box para que se cumpla como ley lo ponemos acá*/
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    
+}
+/* clase utilitaria, para usar mas tarde cada vez que quiero usar esa tipo, solo una linea de codigo */
+.title-ff{
+font-family: "Boldonse", system-ui;
+}
+
+.parrafo{
+    font-size: 24px; /* Tamaño */
+    color: blue; /* Color */
+    text-align: start;
+    word-spacing: 16px; /* espacio entre palabras */
+    letter-spacing: 8px; /* espacios entre letras */
+    /* 
+    Nos permite decorar y cambiar el estilo de la deco
+    */
+    text-decoration: line-through wavy rgb(10, 242, 76); 
+}
+
+.negrita{
+    font-weight: 700;
+    text-decoration: underline;
+    
+}
+
+/* Box modeling */
+
+.caja{
+    width: 180px;
+    height: 180px;
+    background-color: pink;
+   
+    border-radius: 10px;
+    /* color es para texto */
+    color: palevioletred;
+    /* se suma a el ancho del cuadrado que hice y pasa a medir 200x200 */
+    /* top, right, bottom, y left */
+    padding: 10px 20px 40px 60px;
+
+    border: 10px solid palevioletred; 
+
+    /* va del margen de la pagina, sirve para imagenes y demas podemos abreviarla*/
+    margin-left: 200px;
+}

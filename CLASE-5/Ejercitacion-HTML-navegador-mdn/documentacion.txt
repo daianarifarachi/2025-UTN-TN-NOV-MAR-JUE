@@ -1,0 +1,15 @@
+El for= lo usamos para conectar el label con un imput
+
+<label> for=nombre-del-id
+</label>
+
+<imput id="nombre-del-id">
+
+id= darle un nombre unico 
+
+El imput y el label se conectan mediante for y mediante el id, y eso hace que se haga bien, que este correctamente.
+Los diseños de hoy en dia usan mucho el placeholder.
+
+
+Debes usar una etiqueta <label> en HTML cada vez que crees un campo de formulario (<input>, <textarea>, <select>, etc.) para proporcionar una descripción textual asociada a él. Esto mejora la accesibilidad.
+

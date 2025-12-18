@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Pagina de contacto</h1>
+    <!-- En un formulario tenemos diferentes campos, y está bueno dividirlos con divs -->
+    <!-- FORM 
+     nombre
+     email
+     nro_telefono
+     mensaje-->
+    <form>
+        <!-- Nombre -->
+        <div>
+            <!-- label es una descripcion de que va en el campo -->
+            <!-- for: se conecta al id del input relacionado-atributo for es obligatorio, lo que ponga en el for="" hay que ponerlo en el id en el iput(atributo para conectar el label, con el input ) -->
+            <label for="nombre">Ingrese el nombre:</label>
+            <!-- imput es un lugar entrada de datos ahi va. air la info -->
+            <input type="text" id="nombre" required> 
+            <!-- required es para que sea requerido si o si -->
+        </div>
+    </form>
+
+    <form >
+        <!-- Email -->
+        <div>
+
+            <label for="email">Ingrese el email</label>
+            <!-- hay distintos tipos de input, depende que quiera poner le cambio el input -->
+            <input type="email" id="email">
+            <!-- IMPUTS: Para que mi boton pueda servir para enviar tengo que ponerle el type "submit" esa validacion la da el type submit 
+             Para ver los tipos de inputs, hay una pagina la de mdn, que tiene una tabla de inputs, como el de fecha, te permite elegir fechas, file, que es uno de archivos, month, numer,password, radio (elegir)
+             range (rango), week-->
+            <button type="submit">Enviar</button>
+        </div>
+    </form>
+
+    <form>
+        <!-- Telefono -->
+        <div>
+            <!-- label es una descripcion de lo que va en el campo -->
+            <label for="telefono">Ingrese el numero de telefono</label>
+            <!-- imput number solo me deja escribir numeros no letras -->
+            <input type="number" id="telefono">
+            <!-- Para probar si esto esta bien es clickear en el texto y ver si me abre el lugar para completar, eso demuestra si esta ok la coneccion entre el label y el input -->
+        </div>
+    </form>
+</body>
+
+</html>

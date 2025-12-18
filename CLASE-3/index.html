@@ -1,0 +1,98 @@
+<!-- El tipo de archivo es HTML -->
+<!DOCTYPE html>
+<html lang="en"> <!-- Lang marca el lenguaje del navegador -->
+
+<head>
+
+    <meta charset="UTF-8"> <!-- El charset es la codificación de los caracteres -->
+
+    <!-- El viewport es el contenido de la pagina la pagina en si misma, lo que dice esta etiqueta es que el ancho se va a ajustar al dispositivo que esté en uso. Ajuste del dispositivo -adaptabilidad  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Aprende a hacer pizza rellena conmigo">
+    <title>Document</title>
+</head>
+
+<body>
+    <a href="./contacto.html">Ir a contacto</a>
+
+    <h1> Como hacer una buena pizza rellena</h1>
+    <!-- Rutas relativas: es relativo a la posicion en la que estoy, en la carpeta en la que estoy, index html esta en clase 3, yo busco - clase 3 me voy a mover a la carpeta images - ahi esta mi imagen el (.) punto hace referencia y con la barra / me muevo a tal lugar el -->
+
+    <!-- Alt: 
+    - Es el texto alternativo si la imagen se cae, te aparece el texto, o si no llegaba a cargar la iamgen 
+    - Texto alternativo Sirve para mejorar la accesibilidad de la pagina - Inclusión lectores de pantalla para analizar la pantalla - Para gente no vidente. 
+    -->
+
+    <img src="./images/pizza-rellena.webp" width="500px" alt="pizza rellena">
+
+    <!-- ATRIBUTOS VIDEO: -
+      * controls: Si no le ponemos el atributo controls, el video va a aparecer solo como imagen y no le voy a poder dar play.
+      * autoplay: me reproduce el video automaticamente, pero no puedo poner autoplay si no lo muteo, o sino doy controles, porque es muy invasivo para el usuario y pueden bloquear la pagina:  
+            -autoplay muted 
+            -autoplay controls
+            -autoplay loop (deja el video en bucle) PREGUNTAAAA: TENGO QUE PONERLE CONTROLS O MUTE? 
+    -->
+    <video src="./videos/Video-Pizza-Rellena.mp4" autoplay muted controls ></video> 
+
+    <!-- iframe: sirve para traer una pagina externa a mi pagina web, hay paginas que rechazan la conexion --> 
+    <iframe width="1497" height="654" src="https://www.youtube.com/embed/iQyr2dnP_bs" title="Ravioles Caseros de Ricota (La Receta de Doña Petrona)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+
+    <!-- Parrafo -->
+    <p> La reina de las pizzas porteñas*: ¡Fugazzeta rellena!
+        Cebolla dorada, quesos derretidos y una base que es pura magia. ¿El secreto detrás de esta maravilla?
+        Lo encuentras en mi canal El Pastificio de Nicola. 🍕✨
+        Vení a descubrir cómo hacerla paso a paso y sorprende a todos con esta delicia. ¡Te espero!
+    </p>
+    <p>La fusión de hoy es de pizza con empanada de jamón y queso. Y también con cebolla de verdeo porque aguante
+        ponerle erdeo a todo lo que se pueda!
+        Es una muy buena opción para deleitar en una cena con amigos, por ejemplo…
+        ¡Es muy fácil y rápida! Y de un bollo de masa pueden salir varias que ustedes pueden rellenar de la manera que
+        más gusten con amor y creatividad.
+        No hay mucho más para decir así que los dejo con la receta:
+    </p>
+<!-- 
+    LISTAS:
+    Order list (ordenadas - si importa el orden )
+    <ol></ol>
+
+    Unorder list (desordenadas)
+    <ul></ul>
+
+    Cada lista tiene internamente 
+    <li></li> (List Item)
+    -->
+
+    <h2>
+        <span>Ingredientes</span>
+        <!-- <span> Es decoracion, para texto decorativo, no llega a ser un parrafo, ni unn botón, texto que no cumplen una funcionalidad pero decoran la pagina </span>  -->
+        <br>
+        para tres pizzas
+        <!-- <br> el br es para hacer saltos de linea en un mismo parrafo
+        o para saltos de linea en un titulo, en una decoracion -->
+    </h2>
+    <ul>
+        <li>Harina 0000 1 kilo</li>
+        <li>Sal 20 grs</li>
+        <li>Aceite 4 cdas</li>
+        <li>Agua 550 cc</li>
+        <!-- SUBLISTAS son listas adentro de otras listas <li> <ul>  <li> </li> </ul> </li> -->
+        <li>
+            Levadura 50 grs
+            <ul> 
+                <li>Fresca</li>
+                <li>Seca</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Receta</h2>
+    <!--  <ol type="1"> podria poner esto para que esten ordenadas por 1, 2, 3 - pero se puede hacer de CCS -->
+    <ol type="1">
+        <li>Primero lo primero, la masa: Vamos a hacer una corona con la harina con la sal en los bordes, dejando un agujerito en el centro.  Agregar en el centro el agua junto con la levadura y el aceite. Integrar y una vez que esté armado el bollo, reservar y dejar levar al doble de tamaño en un lugar de temperatura templada.</li>
+        <li>Una vez que haya levado, separar dos bollitos y estirarlos con un palo de amasar.</li>
+    </ol>
+    
+</body>
+
+</html>
